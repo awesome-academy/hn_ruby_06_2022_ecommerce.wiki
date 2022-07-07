@@ -1,0 +1,3 @@
+- Project redmine: https://edu-redmine.sun-asterisk.vn/projects/hn_ruby_06_2022_ecommerce/issues
+- Requirement: https://docs.google.com/spreadsheets/d/10tnz0Ysc8xc5l2puueqBovz8VTUGjC2-EffugM48EDs/edit#gid=1948568247
+- Link hướng dẫn Project 1: https://github.com/framgia/Training-Guideline/blob/master/Rails/project1.md
